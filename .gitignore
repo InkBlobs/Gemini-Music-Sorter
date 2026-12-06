@@ -1,0 +1,4 @@
+.env
+.cache
+sorted_tracks.json
+__pycache__/
